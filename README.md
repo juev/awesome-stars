@@ -146,13 +146,14 @@
 - [searxng/searxng](https://github.com/searxng/searxng) – SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.
 - [simonw/llm](https://github.com/simonw/llm) – Access large language models from the command-line
 - [sissbruecker/linkding](https://github.com/sissbruecker/linkding) – Self-hosted bookmark manager that is designed be to be minimal, fast, and easy to set up using Docker.
-- [w1zardz/amnezia-vpn-russia-split-tunneling](https://github.com/w1zardz/amnezia-vpn-russia-split-tunneling) – Списки российских сайтов и IP для раздельного туннелирования в AmneziaVPN: банки и Госуслуги напрямую. Установщики Windows/macOS, ручной импорт Android/iOS/Linux, сохранение своих правил. Ежедневная сборка.
+- [w1zardz/amnezia-vpn-russia-split-tunneling](https://github.com/w1zardz/amnezia-vpn-russia-split-tunneling) – Автообновляемые списки 1570+ российских доменов и ~1050 чистых RU-подсетей для раздельного туннелирования в Amnezia VPN / AmneziaWG: банки, Госуслуги, VoWiFi напрямую. Установщики Windows/macOS, JSON Android/iOS/Linux, Happ, WireGuard.
 
 <div id="rust"></div>
 
 ## Rust
 
 - [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) – ripgrep recursively searches directories for a regex pattern while respecting your gitignore
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) – The open source coding agent.
 - [astral-sh/uv](https://github.com/astral-sh/uv) – An extremely fast Python package and project manager, written in Rust.
 - [containers/podlet](https://github.com/containers/podlet) – Generate Podman Quadlet files from a Podman command, compose file, or existing object
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) – Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
@@ -182,7 +183,6 @@
 ## TypeScript
 
 - [Vinzent03/obsidian-git](https://github.com/Vinzent03/obsidian-git) – Integrate Git version control with automatic commit-and-sync and other advanced features in Obsidian.md
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) – The open source coding agent.
 - [anthropics/claude-code](https://github.com/anthropics/claude-code) – Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
 - [community-archive/obsidian-zotero-integration](https://github.com/community-archive/obsidian-zotero-integration) – Insert and import citations, bibliographies, notes, and PDF annotations from Zotero into Obsidian.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) – DeepSeek Harness: Everything is a Plugin.
