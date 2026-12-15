@@ -15,6 +15,7 @@
 - [JavaScript](#javascript)
 - [Jupyter Notebook](#jupyter-notebook)
 - [Kotlin](#kotlin)
+- [Lean](#lean)
 - [Lua](#lua)
 - [Others](#others)
 - [Python](#python)
@@ -120,6 +121,12 @@
 ## Kotlin
 
 - [ReadYouApp/ReadYou](https://github.com/ReadYouApp/ReadYou) – An Android RSS reader presented in Material You style.
+
+<div id="lean"></div>
+
+## Lean
+
+- [openai/math](https://github.com/openai/math)
 
 <div id="lua"></div>
 
