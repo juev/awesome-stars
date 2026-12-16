@@ -167,7 +167,7 @@
 - [ducaale/xh](https://github.com/ducaale/xh) – Friendly and fast tool for sending HTTP requests
 - [harehare/mq](https://github.com/harehare/mq) – A jq-like Markdown query language for command-line processing
 - [jdx/mise](https://github.com/jdx/mise) – dev tools, env vars, task runner
-- [openai/codex](https://github.com/openai/codex) – Lightweight coding agent that runs in your terminal
+- [openai/codex](https://github.com/openai/codex) – Coding agent that runs in your terminal
 - [sharkdp/fd](https://github.com/sharkdp/fd) – A simple, fast and user-friendly alternative to 'find'
 - [typst/typst](https://github.com/typst/typst) – A markup-based typesetting system that is powerful and easy to learn.
 - [zed-industries/zed](https://github.com/zed-industries/zed) – Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
