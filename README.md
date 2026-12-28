@@ -87,7 +87,7 @@
 
 ## HTML
 
-- [drduh/YubiKey-Guide](https://github.com/drduh/YubiKey-Guide) – Community guide to using YubiKey for GnuPG and SSH - protect secrets with hardware crypto.
+- [drduh/YubiKey-Guide](https://github.com/drduh/YubiKey-Guide) – Community guide to using YubiKey for GPG and SSH - protect secrets with hardware crypto
 
 <div id="haskell"></div>
 
