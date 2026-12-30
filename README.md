@@ -153,7 +153,6 @@
 - [searxng/searxng](https://github.com/searxng/searxng) – SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.
 - [simonw/llm](https://github.com/simonw/llm) – Access large language models from the command-line
 - [sissbruecker/linkding](https://github.com/sissbruecker/linkding) – Self-hosted bookmark manager that is designed be to be minimal, fast, and easy to set up using Docker.
-- [w1zardz/amnezia-vpn-russia-split-tunneling](https://github.com/w1zardz/amnezia-vpn-russia-split-tunneling) – Автообновляемые списки 1570+ российских доменов и ~1050 чистых RU-подсетей для раздельного туннелирования в Amnezia VPN / AmneziaWG: банки, Госуслуги, VoWiFi напрямую. Установщики Windows/macOS, JSON Android/iOS/Linux, Happ, WireGuard.
 
 <div id="rust"></div>
 
@@ -170,6 +169,7 @@
 - [openai/codex](https://github.com/openai/codex) – Coding agent that runs in your terminal
 - [sharkdp/fd](https://github.com/sharkdp/fd) – A simple, fast and user-friendly alternative to 'find'
 - [typst/typst](https://github.com/typst/typst) – A markup-based typesetting system that is powerful and easy to learn.
+- [w1zardz/amnezia-vpn-russia-split-tunneling](https://github.com/w1zardz/amnezia-vpn-russia-split-tunneling) – Автообновляемые списки 1570+ российских доменов и ~1050 чистых RU-подсетей для раздельного туннелирования в Amnezia VPN / AmneziaWG: банки, Госуслуги, VoWiFi напрямую. Установщики Windows/macOS, JSON Android/iOS/Linux, Happ, WireGuard.
 - [zed-industries/zed](https://github.com/zed-industries/zed) – Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
 
 <div id="swift"></div>
